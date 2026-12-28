@@ -1,0 +1,8 @@
+# Days on which the bank is closed. The schedule takes the last day of the month on which it is open.
+# A year that is not listed stops the schedule, so that nobody forgets to add it.
+name = "Example bank"
+rest = ["sat", "sun"]
+
+[holidays]
+2026 = ["2026-01-01", "2026-04-03", "2026-04-06", "2026-05-01", "2026-07-01", "2026-10-01", "2026-12-25"]
+2027 = ["2027-01-01", "2027-03-26", "2027-03-29", "2027-07-01", "2027-10-01", "2027-12-27"]

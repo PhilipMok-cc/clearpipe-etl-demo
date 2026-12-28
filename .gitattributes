@@ -1,0 +1,4 @@
+# The data must arrive byte for byte, on Windows too.
+/*/data/** -text
+/*/rules/** -text
+/first-report/orders.csv -text

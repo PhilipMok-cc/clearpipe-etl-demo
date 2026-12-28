@@ -1,0 +1,5 @@
+{
+  "run": "clearpipe run pipelines/rwa.pipe.md -p in_dir={in} -p out_dir={out}",
+  "test": "clearpipe test pipelines/rwa.pipe.md",
+  "trace": "clearpipe query - -t portion={out}/out_portion.parquet -t alloc={out}/out_alloc.parquet -p 'asset_class={asset_class}' -p 'pd_band={pd_band}' < sql/trace.sql"
+}

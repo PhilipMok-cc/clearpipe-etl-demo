@@ -1,0 +1,29 @@
+{
+ "date": "2026-10-30",
+ "rates": [
+  {
+   "currency": "HKD",
+   "hkd": "1"
+  },
+  {
+   "currency": "USD",
+   "hkd": "7.8"
+  },
+  {
+   "currency": "CNY",
+   "hkd": "1.0935"
+  },
+  {
+   "currency": "EUR",
+   "hkd": "8.4712"
+  },
+  {
+   "currency": "JPY",
+   "hkd": "0.05127"
+  },
+  {
+   "currency": "GBP",
+   "hkd": "9.9325"
+  }
+ ]
+}

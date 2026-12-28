@@ -1,0 +1,6 @@
+topic,text
+What this is,"The credit-risk (RWA) report of a simulated bank, made by ClearPipe ETL. It simulates the credit-risk figures of a regulatory report and is not a return."
+Data,"All data is generated. No customer, loan or company in it exists."
+Rules,"A simplified reading of the Banking (Capital) Rules (Cap. 155L) and other public texts; see REGULATIONS.md. Not for real reporting."
+Not advice,"This is not regulatory advice, and it is not endorsed by or connected with the HKMA or any bank."
+Unit,Amounts are in Hong Kong dollars.

@@ -1,0 +1,241 @@
+order_id,order_date,country,product,quantity,sales
+A0001,2026-11-01,Hong Kong,Teapot,2,65.80
+A0002,2026-11-01,Singapore,Green tea,1,6.50
+A0003,2026-11-01,Japan,Green tea,3,19.50
+A0004,2026-11-01,Hong Kong,Filter papers,2,6.40
+A0005,2026-11-01,Hong Kong,Mug,4,39.20
+A0006,2026-11-01,Hong Kong,Green tea,4,26.00
+A0007,2026-11-01,Taiwan,Filter papers,1,3.20
+A0008,2026-11-01,Japan,Filter papers,1,3.20
+A0009,2026-11-02,Taiwan,Mug,1,9.80
+A0010,2026-11-02,Hong Kong,Green tea,2,13.00
+A0011,2026-11-02,Japan,Coffee beans,1,14.00
+A0012,2026-11-02,Hong Kong,Filter papers,2,6.40
+A0013,2026-11-02,Hong Kong,Filter papers,2,6.40
+A0014,2026-11-02,Japan,Filter papers,1,3.20
+A0015,2026-11-02,Japan,Filter papers,2,6.40
+A0016,2026-11-02,Singapore,Filter papers,4,12.80
+A0017,2026-11-03,Hong Kong,Mug,4,39.20
+A0018,2026-11-03,Singapore,Coffee beans,2,28.00
+A0019,2026-11-03,Japan,Coffee beans,1,14.00
+A0020,2026-11-03,Taiwan,Filter papers,4,12.80
+A0021,2026-11-03,Japan,Mug,3,29.40
+A0022,2026-11-03,Japan,Green tea,1,6.50
+A0023,2026-11-03,Hong Kong,Coffee beans,3,42.00
+A0024,2026-11-03,Hong Kong,Mug,4,39.20
+A0025,2026-11-04,Hong Kong,Green tea,3,19.50
+A0026,2026-11-04,Japan,Teapot,4,131.60
+A0027,2026-11-04,Taiwan,Mug,1,9.80
+A0028,2026-11-04,Singapore,Teapot,4,131.60
+A0029,2026-11-04,Singapore,Green tea,1,6.50
+A0030,2026-11-04,Hong Kong,Teapot,4,131.60
+A0031,2026-11-04,Hong Kong,Mug,3,29.40
+A0032,2026-11-04,Hong Kong,Mug,3,29.40
+A0033,2026-11-05,Hong Kong,Green tea,4,26.00
+A0034,2026-11-05,Singapore,Teapot,2,65.80
+A0035,2026-11-05,Taiwan,Mug,4,39.20
+A0036,2026-11-05,Hong Kong,Mug,1,9.80
+A0037,2026-11-05,Taiwan,Mug,3,29.40
+A0038,2026-11-05,Singapore,Mug,3,29.40
+A0039,2026-11-05,Taiwan,Teapot,4,131.60
+A0040,2026-11-05,Hong Kong,Coffee beans,1,14.00
+A0041,2026-11-06,Hong Kong,Coffee beans,2,28.00
+A0042,2026-11-06,Hong Kong,Filter papers,2,6.40
+A0043,2026-11-06,Japan,Green tea,2,13.00
+A0044,2026-11-06,Taiwan,Teapot,3,98.70
+A0045,2026-11-06,Japan,Filter papers,1,3.20
+A0046,2026-11-06,Hong Kong,Filter papers,4,12.80
+A0047,2026-11-06,Japan,Mug,1,9.80
+A0048,2026-11-06,Hong Kong,Mug,1,9.80
+A0049,2026-11-07,Hong Kong,Coffee beans,4,56.00
+A0050,2026-11-07,Hong Kong,Teapot,1,32.90
+A0051,2026-11-07,Japan,Filter papers,2,6.40
+A0052,2026-11-07,Hong Kong,Teapot,1,32.90
+A0053,2026-11-07,Hong Kong,Coffee beans,4,56.00
+A0054,2026-11-07,Japan,Teapot,3,98.70
+A0055,2026-11-07,Hong Kong,Mug,1,9.80
+A0056,2026-11-07,Japan,Mug,4,39.20
+A0057,2026-11-08,Hong Kong,Teapot,1,32.90
+A0058,2026-11-08,Japan,Teapot,3,98.70
+A0059,2026-11-08,Hong Kong,Coffee beans,1,14.00
+A0060,2026-11-08,Hong Kong,Filter papers,3,9.60
+A0061,2026-11-08,Singapore,Filter papers,1,3.20
+A0062,2026-11-08,Singapore,Teapot,1,32.90
+A0063,2026-11-08,Taiwan,Teapot,3,98.70
+A0064,2026-11-08,Japan,Teapot,2,65.80
+A0065,2026-11-09,Japan,Filter papers,3,9.60
+A0066,2026-11-09,Singapore,Filter papers,2,6.40
+A0067,2026-11-09,Hong Kong,Mug,2,19.60
+A0068,2026-11-09,Singapore,Mug,3,29.40
+A0069,2026-11-09,Japan,Green tea,3,19.50
+A0070,2026-11-09,Japan,Coffee beans,3,42.00
+A0071,2026-11-09,Hong Kong,Teapot,3,98.70
+A0072,2026-11-09,Japan,Green tea,2,13.00
+A0073,2026-11-10,Japan,Teapot,2,65.80
+A0074,2026-11-10,Japan,Filter papers,1,3.20
+A0075,2026-11-10,Taiwan,Teapot,1,32.90
+A0076,2026-11-10,Singapore,Green tea,4,26.00
+A0077,2026-11-10,Taiwan,Coffee beans,4,56.00
+A0078,2026-11-10,Hong Kong,Mug,3,29.40
+A0079,2026-11-10,Hong Kong,Mug,4,39.20
+A0080,2026-11-10,Hong Kong,Green tea,2,13.00
+A0081,2026-11-11,Hong Kong,Coffee beans,1,14.00
+A0082,2026-11-11,Japan,Mug,2,19.60
+A0083,2026-11-11,Japan,Filter papers,4,12.80
+A0084,2026-11-11,Japan,Teapot,2,65.80
+A0085,2026-11-11,Hong Kong,Coffee beans,1,14.00
+A0086,2026-11-11,Japan,Green tea,2,13.00
+A0087,2026-11-11,Hong Kong,Coffee beans,2,28.00
+A0088,2026-11-11,Japan,Coffee beans,3,42.00
+A0089,2026-11-12,Hong Kong,Filter papers,3,9.60
+A0090,2026-11-12,Hong Kong,Mug,2,19.60
+A0091,2026-11-12,Japan,Teapot,4,131.60
+A0092,2026-11-12,Singapore,Filter papers,4,12.80
+A0093,2026-11-12,Japan,Filter papers,2,6.40
+A0094,2026-11-12,Taiwan,Filter papers,1,3.20
+A0095,2026-11-12,Singapore,Coffee beans,1,14.00
+A0096,2026-11-12,Hong Kong,Coffee beans,2,28.00
+A0097,2026-11-13,Japan,Filter papers,1,3.20
+A0098,2026-11-13,Singapore,Teapot,4,131.60
+A0099,2026-11-13,Hong Kong,Green tea,1,6.50
+A0100,2026-11-13,Singapore,Teapot,1,32.90
+A0101,2026-11-13,Japan,Filter papers,4,12.80
+A0102,2026-11-13,Hong Kong,Green tea,4,26.00
+A0103,2026-11-13,Singapore,Filter papers,2,6.40
+A0104,2026-11-13,Japan,Mug,4,39.20
+A0105,2026-11-14,Taiwan,Coffee beans,3,42.00
+A0106,2026-11-14,Hong Kong,Coffee beans,4,56.00
+A0107,2026-11-14,Japan,Green tea,4,26.00
+A0108,2026-11-14,Japan,Green tea,2,13.00
+A0109,2026-11-14,Singapore,Coffee beans,3,42.00
+A0110,2026-11-14,Hong Kong,Coffee beans,3,42.00
+A0111,2026-11-14,Hong Kong,Coffee beans,4,56.00
+A0112,2026-11-14,Taiwan,Green tea,4,26.00
+A0113,2026-11-15,Hong Kong,Coffee beans,2,28.00
+A0114,2026-11-15,Hong Kong,Mug,4,39.20
+A0115,2026-11-15,Hong Kong,Coffee beans,3,42.00
+A0116,2026-11-15,Hong Kong,Teapot,1,32.90
+A0117,2026-11-15,Singapore,Mug,4,39.20
+A0118,2026-11-15,Japan,Mug,3,29.40
+A0119,2026-11-15,Hong Kong,Teapot,1,32.90
+A0120,2026-11-15,Hong Kong,Coffee beans,1,14.00
+A0121,2026-11-16,Taiwan,Teapot,1,32.90
+A0122,2026-11-16,Singapore,Coffee beans,3,42.00
+A0123,2026-11-16,Hong Kong,Mug,3,29.40
+A0124,2026-11-16,Singapore,Filter papers,4,12.80
+A0125,2026-11-16,Hong Kong,Green tea,3,19.50
+A0126,2026-11-16,Taiwan,Coffee beans,4,56.00
+A0127,2026-11-16,Japan,Teapot,1,32.90
+A0128,2026-11-16,Japan,Teapot,1,32.90
+A0129,2026-11-17,Hong Kong,Coffee beans,1,14.00
+A0130,2026-11-17,Hong Kong,Green tea,4,26.00
+A0131,2026-11-17,Taiwan,Filter papers,4,12.80
+A0132,2026-11-17,Hong Kong,Teapot,2,65.80
+A0133,2026-11-17,Taiwan,Coffee beans,1,14.00
+A0134,2026-11-17,Hong Kong,Teapot,1,32.90
+A0135,2026-11-17,Japan,Teapot,3,98.70
+A0136,2026-11-17,Japan,Coffee beans,3,42.00
+A0137,2026-11-18,Hong Kong,Coffee beans,3,42.00
+A0138,2026-11-18,Hong Kong,Green tea,3,19.50
+A0139,2026-11-18,Japan,Green tea,2,13.00
+A0140,2026-11-18,Hong Kong,Coffee beans,4,56.00
+A0141,2026-11-18,Japan,Mug,4,39.20
+A0142,2026-11-18,Singapore,Mug,3,29.40
+A0143,2026-11-18,Hong Kong,Coffee beans,3,42.00
+A0144,2026-11-18,Taiwan,Coffee beans,4,56.00
+A0145,2026-11-19,Hong Kong,Green tea,2,13.00
+A0146,2026-11-19,Hong Kong,Teapot,4,131.60
+A0147,2026-11-19,Taiwan,Green tea,4,26.00
+A0148,2026-11-19,Singapore,Teapot,2,65.80
+A0149,2026-11-19,Hong Kong,Green tea,4,26.00
+A0150,2026-11-19,Hong Kong,Teapot,4,131.60
+A0151,2026-11-19,Taiwan,Teapot,3,98.70
+A0152,2026-11-19,Hong Kong,Filter papers,3,9.60
+A0153,2026-11-20,Hong Kong,Teapot,2,65.80
+A0154,2026-11-20,Hong Kong,Green tea,3,19.50
+A0155,2026-11-20,Japan,Mug,3,29.40
+A0156,2026-11-20,Japan,Coffee beans,2,28.00
+A0157,2026-11-20,Hong Kong,Green tea,1,6.50
+A0158,2026-11-20,Hong Kong,Green tea,2,13.00
+A0159,2026-11-20,Hong Kong,Green tea,4,26.00
+A0160,2026-11-20,Hong Kong,Teapot,2,65.80
+A0161,2026-11-21,Japan,Filter papers,2,6.40
+A0162,2026-11-21,Singapore,Filter papers,4,12.80
+A0163,2026-11-21,Hong Kong,Mug,2,19.60
+A0164,2026-11-21,Hong Kong,Filter papers,2,6.40
+A0165,2026-11-21,Singapore,Filter papers,4,12.80
+A0166,2026-11-21,Taiwan,Filter papers,2,6.40
+A0167,2026-11-21,Singapore,Filter papers,1,3.20
+A0168,2026-11-21,Hong Kong,Filter papers,2,6.40
+A0169,2026-11-22,Japan,Green tea,2,13.00
+A0170,2026-11-22,Taiwan,Green tea,4,26.00
+A0171,2026-11-22,Japan,Filter papers,1,3.20
+A0172,2026-11-22,Japan,Filter papers,2,6.40
+A0173,2026-11-22,Singapore,Green tea,4,26.00
+A0174,2026-11-22,Japan,Filter papers,1,3.20
+A0175,2026-11-22,Hong Kong,Green tea,4,26.00
+A0176,2026-11-22,Hong Kong,Green tea,3,19.50
+A0177,2026-11-23,Singapore,Coffee beans,2,28.00
+A0178,2026-11-23,Taiwan,Mug,4,39.20
+A0179,2026-11-23,Taiwan,Green tea,4,26.00
+A0180,2026-11-23,Japan,Teapot,1,32.90
+A0181,2026-11-23,Japan,Coffee beans,1,14.00
+A0182,2026-11-23,Japan,Teapot,3,98.70
+A0183,2026-11-23,Hong Kong,Teapot,2,65.80
+A0184,2026-11-23,Hong Kong,Green tea,4,26.00
+A0185,2026-11-24,Singapore,Green tea,2,13.00
+A0186,2026-11-24,Japan,Teapot,3,98.70
+A0187,2026-11-24,Taiwan,Mug,1,9.80
+A0188,2026-11-24,Hong Kong,Filter papers,2,6.40
+A0189,2026-11-24,Hong Kong,Green tea,4,26.00
+A0190,2026-11-24,Singapore,Mug,1,9.80
+A0191,2026-11-24,Hong Kong,Mug,3,29.40
+A0192,2026-11-24,Japan,Coffee beans,1,14.00
+A0193,2026-11-25,Taiwan,Coffee beans,3,42.00
+A0194,2026-11-25,Taiwan,Coffee beans,3,42.00
+A0195,2026-11-25,Japan,Teapot,2,65.80
+A0196,2026-11-25,Hong Kong,Mug,4,39.20
+A0197,2026-11-25,Singapore,Green tea,4,26.00
+A0198,2026-11-25,Singapore,Mug,3,29.40
+A0199,2026-11-25,Hong Kong,Mug,3,29.40
+A0200,2026-11-25,Hong Kong,Green tea,3,19.50
+A0201,2026-11-26,Hong Kong,Teapot,4,131.60
+A0202,2026-11-26,Taiwan,Coffee beans,1,14.00
+A0203,2026-11-26,Hong Kong,Teapot,3,98.70
+A0204,2026-11-26,Taiwan,Mug,4,39.20
+A0205,2026-11-26,Hong Kong,Filter papers,1,3.20
+A0206,2026-11-26,Taiwan,Mug,3,29.40
+A0207,2026-11-26,Hong Kong,Teapot,1,32.90
+A0208,2026-11-26,Hong Kong,Teapot,2,65.80
+A0209,2026-11-27,Japan,Teapot,4,131.60
+A0210,2026-11-27,Singapore,Coffee beans,3,42.00
+A0211,2026-11-27,Singapore,Mug,1,9.80
+A0212,2026-11-27,Singapore,Mug,2,19.60
+A0213,2026-11-27,Japan,Green tea,4,26.00
+A0214,2026-11-27,Japan,Coffee beans,3,42.00
+A0215,2026-11-27,Hong Kong,Filter papers,2,6.40
+A0216,2026-11-27,Hong Kong,Mug,3,29.40
+A0217,2026-11-28,Hong Kong,Teapot,3,98.70
+A0218,2026-11-28,Japan,Coffee beans,3,42.00
+A0219,2026-11-28,Hong Kong,Mug,1,9.80
+A0220,2026-11-28,Hong Kong,Coffee beans,1,14.00
+A0221,2026-11-28,Japan,Mug,2,19.60
+A0222,2026-11-28,Japan,Teapot,4,131.60
+A0223,2026-11-28,Hong Kong,Filter papers,2,6.40
+A0224,2026-11-28,Japan,Coffee beans,3,42.00
+A0225,2026-11-29,Hong Kong,Teapot,2,65.80
+A0226,2026-11-29,Taiwan,Filter papers,2,6.40
+A0227,2026-11-29,Hong Kong,Mug,4,39.20
+A0228,2026-11-29,Hong Kong,Filter papers,2,6.40
+A0229,2026-11-29,Japan,Teapot,1,32.90
+A0230,2026-11-29,Hong Kong,Filter papers,3,9.60
+A0231,2026-11-29,Hong Kong,Filter papers,2,6.40
+A0232,2026-11-29,Hong Kong,Coffee beans,4,56.00
+A0233,2026-11-30,Taiwan,Mug,4,39.20
+A0234,2026-11-30,Hong Kong,Green tea,2,13.00
+A0235,2026-11-30,Hong Kong,Mug,4,39.20
+A0236,2026-11-30,Taiwan,Mug,4,39.20
+A0237,2026-11-30,Hong Kong,Coffee beans,1,14.00
+A0238,2026-11-30,Taiwan,Coffee beans,1,14.00
+A0239,2026-11-30,Japan,Mug,1,9.80
+A0240,2026-11-30,Singapore,Green tea,1,6.50

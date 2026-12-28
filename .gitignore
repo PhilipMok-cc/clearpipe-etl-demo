@@ -1,0 +1,13 @@
+# What the examples write.
+/*/datasets/
+/*/.clearpipe/
+/*/state/
+/*/data/out/
+/*/data/history/
+/*/data_dictionary.*
+/rwa-exercise/work/
+/rwa-exercise/venv/
+/rwa-exercise/clearpipe/.clearpipe/
+/rwa-exercise/clearpipe/state/
+__pycache__/
+.DS_Store

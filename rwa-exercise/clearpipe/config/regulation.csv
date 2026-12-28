@@ -1,0 +1,47 @@
+rule,key1,key2,value,note
+LGD_U,NON_FIN_CORP,SENIOR,0.40,FIRB Unsecured LGD; key1 = obligor_type and key2 = seniority
+LGD_U,FIN_CORP,SENIOR,0.45,
+LGD_U,BANK,SENIOR,0.45,
+LGD_U,SOV,SENIOR,0.45,
+LGD_U,NON_FIN_CORP,SUB,0.75,
+LGD_U,FIN_CORP,SUB,0.75,
+LGD_U,BANK,SUB,0.75,
+LGD_U,SOV,SUB,0.75,
+COLL_HC,CASH,,0.00,Collateral deduction rate H_c; key1 = coll_type. When adding new collateral add both COLL_HC and COLL_LGD_S
+COLL_HC,FIN_EQUITY,,0.00,
+COLL_HC,RRE,,0.40,
+COLL_HC,CRE,,0.40,
+COLL_LGD_S,CASH,,0.00,LGD_S for secured portion; key1 = coll_type
+COLL_LGD_S,FIN_EQUITY,,0.00,
+COLL_LGD_S,RRE,,0.20,
+COLL_LGD_S,CRE,,0.20,
+CCF,UCC,,0.10,Corporate CCF; key1 = obs_type
+CCF,IRREVOCABLE,,0.40,
+CCF,DIRECT_SUB,,1.00,
+RRE_RW,false,0.50,0.20,STC residential mortgage weight; key1 = is_ipre and key2 = LTV upper limit (inclusive)
+RRE_RW,false,0.60,0.25,
+RRE_RW,false,0.80,0.30,
+RRE_RW,false,0.90,0.40,
+RRE_RW,false,1.00,0.50,
+RRE_RW,false,999999999,0.70,
+RRE_RW,true,0.50,0.30,
+RRE_RW,true,0.60,0.35,
+RRE_RW,true,0.80,0.45,
+RRE_RW,true,0.90,0.60,
+RRE_RW,true,1.00,0.75,
+RRE_RW,true,999999999,1.05,
+SCALAR,PD_FLOOR,,0.0005,PD floor (excluding sovereign)
+SCALAR,RETAIL_LGD_FLOOR,,0.05,Retail mortgage LGD floor
+SCALAR,H_FX,,0.08,Currency mismatch deduction rate
+SCALAR,SME_SALES_MAX,,500000000,SME turnover upper limit (HKD inclusive)
+SCALAR,LARGE_FI_MULT,,1.25,Correlation coefficient multiplier for is_large_fi
+SCALAR,RETAIL_R,,0.15,Correlation coefficient for retail mortgage
+SCALAR,CONFIDENCE,,0.999,Confidence level for capital formula
+SCALAR,RWA_MULT,,12.5,Multiplier for K to RWA
+SCALAR,STC_DEFAULT_RW,,1.50,STC weight for default
+SCALAR,STC_DEFAULT_RW_PROV,,1.00,STC weight for default where specific provision is sufficient
+SCALAR,STC_DEFAULT_PROV_MIN,,0.20,Minimum ratio of specific provision to (principal + interest)
+SCALAR,STC_NON_REG_RRE_RW,,0.75,Weight for is_regulatory_rre = false
+SCALAR,STC_FX_MULT,,1.5,Unhedged foreign currency mortgage multiplier
+SCALAR,STC_FX_RW_CAP,,1.50,Upper limit of weight after multiplier
+SCALAR,OUTPUT_FLOOR,,0.725,Output floor

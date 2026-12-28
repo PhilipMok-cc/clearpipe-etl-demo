@@ -1,0 +1,5 @@
+# The example "A simulated bank's RWA report". See README.md.
+[defaults]
+timezone = "Asia/Hong_Kong"
+calendar = "bank"
+nullable = false

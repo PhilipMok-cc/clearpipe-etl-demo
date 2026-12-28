@@ -1,0 +1,157 @@
+{
+  "params": {
+    "facilities": 10000000,
+    "seed": 20251231,
+    "phase": 1,
+    "as_of_date": "2025-12-31"
+  },
+  "row_counts": {
+    "dim_obligor": 2000160,
+    "fact_facility": 6000158,
+    "dim_collateral": 2700062,
+    "map_fac_coll": 4144622,
+    "fact_guarantee": 720002,
+    "dim_property": 3555558,
+    "fact_retail_mortgage": 4000003,
+    "ref_fx_rates": 6,
+    "ref_stc_rw": 72
+  },
+  "sha256": {
+    "dim_obligor.parquet": "7f4a3cca6ea618d8a83ab373ff99a5175001dc0394e0772fa5d98c554b2c7118",
+    "fact_facility.parquet": "f01191a5b76dd04ed80cadbf237ac49e73a355ee6f068d4888dc52c06c3a85e2",
+    "dim_collateral.parquet": "03a3398b380ceba3599002a61882aefe55aef2e092ac181ab9c9ee6aac840204",
+    "map_fac_coll.parquet": "77403ce46ce177a4a2b8b525e6f0d1667bd8b4296851ba04dda8e7263296cbc3",
+    "fact_guarantee.parquet": "3a2671d9a8fc6f3e88da227060f787232f10980cabd186f9e38308da4eca19ec",
+    "dim_property.parquet": "bb813b0de90e487d3d025fd64f8299a754c50220de371c32b18a5a541e988863",
+    "fact_retail_mortgage.parquet": "3955647a0f465997b590be8cb4d270e2c1ce9a654468e9b25198a66b6b74bd4c",
+    "ref_fx_rates.parquet": "26938874ecdacc4a21a072127a67faab84a99a5f65e20190bfa23dfb3de99ef8",
+    "ref_stc_rw.parquet": "8c828b6da4511a1ea67d122d8ca414ee5f0f6fa50c0ed231aa8db3e20ac3fa9e"
+  },
+  "distributions": {
+    "book_split": {
+      "corp_facilities": 6000000,
+      "retail_facilities": 4000000,
+      "corp_share": 0.6,
+      "retail_share": 0.4,
+      "trap_corp_facilities": 158,
+      "trap_retail_facilities": 3
+    },
+    "groups_and_obligors": {
+      "n_groups": 1000000,
+      "n_super_groups": 1000,
+      "super_group_share": 0.001,
+      "super_group_fac_share": 0.25,
+      "n_obligors": 2000000,
+      "obligor_to_corp_fac_ratio": 0.333333,
+      "group_to_obligor_ratio": 0.5
+    },
+    "obligor_attributes": {
+      "type_shares": {
+        "SOV": 0.020108,
+        "BANK": 0.060149,
+        "FIN_CORP": 0.080079,
+        "NON_FIN_CORP": 0.839664
+      },
+      "is_large_fi_share_in_fi": 0.299993,
+      "is_large_fi_outside_fi_count": 0,
+      "default_rate": 0.019796,
+      "sov_zero_pd_share": 0.300602,
+      "pd_raw_min": 0.0,
+      "pd_raw_max": 0.199588,
+      "defaulted_pd_eq_1_count": 0,
+      "non_fin_corp_sme_share": 0.650504,
+      "non_fin_corp_sales_null_share": 0.020074,
+      "non_fin_corp_sales_nonpos_share": 0.009924,
+      "non_fin_corp_sales_eq_500m_count": 10871,
+      "ext_rating_nr_share": 0.400274,
+      "ext_rating_null_share": 0.010084
+    },
+    "corp_facilities": {
+      "currency_shares": {
+        "HKD": 0.600342,
+        "USD": 0.19981,
+        "CNY": 0.100076,
+        "EUR": 0.039812,
+        "JPY": 0.039959,
+        "GBP": 0.020001
+      },
+      "min_drawn_hkd": 10000.02,
+      "max_drawn_hkd": 499999932.12,
+      "zero_undrawn_share": 0.399991,
+      "sub_share": 0.050098,
+      "non_default_spec_prov_nonzero_count": 0,
+      "default_spec_prov_avg_ratio": 0.325085
+    },
+    "collateral": {
+      "coll_to_corp_fac_ratio": 0.45,
+      "type_shares": {
+        "CASH": 0.300068,
+        "FIN_EQUITY": 0.149903,
+        "RRE": 0.249995,
+        "CRE": 0.300034,
+        "OTHER_PHYSICAL": 0.0
+      },
+      "single_pledge_share": 0.849423,
+      "shared_pledge_share": 0.150577,
+      "super_group_shared_share": 0.278888,
+      "normal_group_shared_share": 0.107771,
+      "same_currency_share": 0.800187,
+      "cash_has_maturity_share": 1.0,
+      "cash_shorter_than_fac_share": 0.594658,
+      "cash_orig_lt_1y_share": 0.149861,
+      "cash_rem_le_90d_share": 0.158648,
+      "non_cash_null_maturity_share": 0.899906,
+      "seller_call_share": 0.029997
+    },
+    "guarantee": {
+      "guar_to_corp_fac_ratio": 0.12,
+      "guaranteed_fac_share": 0.084505,
+      "same_currency_share": 0.800161,
+      "better_than_borrower_share": 0.502954,
+      "sov_or_bank_guarantor_share": 0.310531,
+      "defaulted_guarantor_share": 0.05019,
+      "seller_call_share": 0.049947
+    },
+    "retail": {
+      "single_lien_prop_share": 0.88,
+      "multi_lien_prop_share": 0.12,
+      "same_rank_prop_share": 0.01995,
+      "ltv_bucket_shares": {
+        "<=50%": 0.269865,
+        "50-60%": 0.179653,
+        "60-80%": 0.270371,
+        "80-90%": 0.140028,
+        "90-100%": 0.089932,
+        ">100%": 0.050151
+      },
+      "exact_ltv_boundary_counts": {
+        "0.50": 70997,
+        "0.60": 70731,
+        "0.80": 71422,
+        "0.90": 71112,
+        "1.00": 70891
+      },
+      "is_ipre_share": 0.150112,
+      "is_regulatory_rre_share": 0.95008,
+      "reval_trigger_share": 0.100038,
+      "fx_mismatch_share": 0.050099,
+      "fx_hedged_given_mismatch_share": 0.301205,
+      "ccf_shares": {
+        "0.1": 0.399491,
+        "0.4": 0.400451,
+        "1.0": 0.200058
+      },
+      "default_rate": 0.015005,
+      "lgd_raw_min": 0.01,
+      "lgd_raw_max": 0.6,
+      "el_be_rate_min": 0.0,
+      "el_be_rate_max": 0.699999,
+      "el_be_gt_lgd_default_count": 33892
+    }
+  },
+  "self_checks": {
+    "trap2_connected": true,
+    "pk_unique": true,
+    "fk_complete": true
+  }
+}
