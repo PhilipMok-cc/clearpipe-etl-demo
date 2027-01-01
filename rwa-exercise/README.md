@@ -12,14 +12,14 @@ reporting tool, it is not regulatory advice, and it is not endorsed by or connec
 
 | 10 million facilities | |
 | --- | --- |
-| Time | **12.6 s**, the median of three runs |
-| Most memory | 8.3 GB |
+| Time | **12.9 s**, the median of five runs |
+| Most memory | 7.2 GB |
 | Checks against the reference answer | 24 of 24 |
 | Machine | one Mac, Apple M6 with 12 cores, 32 GB, macOS 27.2.1 |
-| Date | 28 December 2026 |
+| Date | 31 December 2026, version 0.2.0 |
 
-The time is for one command, from the Parquet files of the input to the eight output files, with nothing else running.
-It was the third time that ClearPipe took this exercise, and it was improved in between. We made the exercise ourselves,
+The time is for one command, from the Parquet files of the input to the eight output files, with nothing else of note running.
+The pipelines are those of the third time that ClearPipe took this exercise, and it was improved in between. We made the exercise ourselves,
 and it is one exercise on one machine: your data and your machine will give other figures.
 
 ## Files
@@ -35,7 +35,7 @@ and it is one exercise on one machine: your data and your machine will give othe
 
 ## Run it yourself
 
-You need ClearPipe ETL 0.1.0 with `clearpipe` in the `PATH` (see [how](../README.md#on-the-command-line)), Python 3.12, and
+You need ClearPipe ETL 0.1.0 or newer with `clearpipe` in the `PATH` (see [how](../README.md#on-the-command-line)), Python 3.12, and
 about 32 GB of memory for the large size. In this folder:
 
 ```bash

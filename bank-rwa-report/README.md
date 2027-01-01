@@ -38,7 +38,7 @@ flowchart LR
 
 ## Run it
 
-You need ClearPipe ETL 0.1.0, with `clearpipe` in the `PATH`. Open a terminal in this folder. Each run takes about a second. On Windows use PowerShell, and `python` where this
+You need ClearPipe ETL 0.1.0 or newer, with `clearpipe` in the `PATH`. Open a terminal in this folder. Each run takes about a second. On Windows use PowerShell, and `python` where this
 page says `python3`.
 
 **1. October goes well.**
