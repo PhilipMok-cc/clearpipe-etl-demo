@@ -4,7 +4,11 @@
 
 **What it can do, in 90 seconds.** The films have a voice; GitHub starts them muted.
 
-https://github.com/user-attachments/assets/e0f8d859-e28d-41eb-a25f-773f1888f1e4
+https://github.com/user-attachments/assets/687e81f9-6214-4927-aa2f-ec02d35c3fc1
+
+**Ask an AI assistant for a report, in 110 seconds.** It adds ClearPipe, then builds, checks and runs the pipeline. [How to do it](https://github.com/PhilipMok-cc/clearpipe-etl#let-your-ai-assistant-do-it).
+
+https://github.com/user-attachments/assets/0022f450-7fed-4725-9d39-a58fc61f9e10
 
 **Download version 0.2.0** · free, Apache-2.0, no sign-up
 
